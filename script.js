@@ -1,0 +1,6 @@
+const menu=document.querySelector('.menu-toggle'), nav=document.querySelector('#nav');
+menu?.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
+const guide=document.querySelector('#ductin-toggle'), panel=document.querySelector('#ductin-panel');
+guide?.addEventListener('click',()=>{panel.hidden=!panel.hidden;guide.setAttribute('aria-expanded',String(!panel.hidden));});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(panel&&!panel.hidden){panel.hidden=true;guide.setAttribute('aria-expanded','false');guide.focus();}if(nav?.classList.contains('open')){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.focus();}}});
+document.querySelector('#consulta')?.addEventListener('submit',e=>{e.preventDefault();const f=e.currentTarget;if(!f.reportValidity())return;const d=new FormData(f);const body=`Nombre: ${d.get('nombre')}\nCorreo: ${d.get('correo')}\nTipo de proyecto: ${d.get('tipo')}\n\n${d.get('mensaje')}`;document.querySelector('#estado').textContent='Se está abriendo tu aplicación de correo. Debes enviar el mensaje desde allí; la consulta todavía no se ha enviado.';location.href='mailto:maraya@magproyectos.cl?subject='+encodeURIComponent('Consulta MAG Proyectos')+'&body='+encodeURIComponent(body);});

@@ -1,0 +1,8 @@
+MAG PROYECTOS — sitio web HTML/CSS/JS
+1. Extrae el ZIP completo a una carpeta.
+2. Abre index.html con Chrome (doble clic).
+3. En Sublime Text, File > Open Folder y selecciona MAG-Proyectos.
+4. Edita styles.css para estilos, script.js para interacciones y los HTML para contenidos.
+5. Para publicar, sube toda la carpeta a un hosting estático. No subas solo index.html.
+
+El diseño se reconstruyó a partir de los PDF de Figma de 1280 px y los recursos originales. No se garantiza coincidencia píxel a píxel: la fuente Montserrat se obtiene de Google Fonts, y se ajustaron espacios y estructura responsive. La página Contacto se completó reutilizando el formulario del inicio. El formulario abre el correo del visitante (no tiene servidor ni confirma envíos). Ductin contiene accesos de ayuda, no es un chatbot de IA conectado. Los textos normativos requieren revisión profesional antes de publicar. Las imágenes de servicios de inicio se recortaron de los PDF originales para conservar sus diagramas. No se incluyeron fuentes tipográficas como archivos.
