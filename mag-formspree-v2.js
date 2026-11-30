@@ -23,6 +23,7 @@ document.querySelector('#consulta')?.addEventListener('submit', async e => {
     if (!response.ok) throw new Error('No se pudo confirmar el envío');
     status.style.color = '#26745B';
     status.textContent = '✓ Consulta enviada. Gracias por contactarnos.';
+    document.dispatchEvent(new CustomEvent('mag:lead-success'));
     f.reset();
   } catch (error) {
     status.style.color = '#B42318';
